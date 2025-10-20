@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard e-Bansos Lurah</title>
+  <link rel="stylesheet" href="dasboard.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+  <h2>SIPANSOS</h2>
+  <a href="dasboard.html">🏠 Dashboard</a>
+  <a href="pengajuan.html">📄 Pengajuan</a>
+  <a href="verifikasi.html">✅ Verifikasi</a>
+  <a href="penyaluran.html">📦 Penyaluran</a>
+  <a href="laporan.html">📊 Laporan</a>
+  <a href="pengaturan.html">⚙️ Pengaturan</a>
+</div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="header">
+      <h1>Dashboard e-Bansos Lurah</h1>
+      <div>👤 Admin</div>
+    </div>
+
+    <!-- Statistik Cards -->
+    <div class="cards">
+      <div class="card">
+        <h3>Pengajuan Masuk</h3>
+        <p id="masuk">50</p>
+      </div>
+      <div class="card">
+        <h3>Disetujui</h3>
+        <p id="disetujui">30</p>
+      </div>
+      <div class="card">
+        <h3>Ditolak</h3>
+        <p id="ditolak">5</p>
+      </div>
+      <div class="card">
+        <h3>Penerima Aktif</h3>
+        <p id="aktif">25</p>
+      </div>
+    </div>
+
+    <!-- Chart Section -->
+    <div class="chart">
+      <h2>Tren Pengajuan Bansos</h2>
+      <canvas id="myChart"></canvas>
+    </div>
+
+    <!-- Table Section -->
+    <div class="table-section">
+      <h2>Pengajuan Terbaru</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>NIK</th>
+            <th>Status</th>
+            <th>Tanggal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Andi</td>
+            <td>123456789</td>
+            <td>Menunggu</td>
+            <td>12-09-2025</td>
+          </tr>
+          <tr>
+            <td>Siti</td>
+            <td>987654321</td>
+            <td>Disetujui</td>
+            <td>10-09-2025</td>
+          </tr>
+          <tr>
+            <td>Budi</td>
+            <td>564738291</td>
+            <td>Ditolak</td>
+            <td>08-09-2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ChartJS & Script -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="dasboard.js"></script>
+</body>
+</html>

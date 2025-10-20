@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #2c3e50;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  margin: 8px 0;
+  border-radius: 5px;
+}
+.sidebar a:hover, .sidebar a.active {
+  background: #34495e;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form-container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+textarea {
+  resize: none;
+}
+.btn-submit {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-submit:hover {
+  background: #219150;
+}
+
+/* Output */
+.output {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f4f6f7;
+  border-radius: 5px;
+  display: none;
+}
+
+/* ... (CSS sidebar, form dll tetap sama) ... */
+
+/* Riwayat */
+.riwayat {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.riwayat table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.riwayat th, .riwayat td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.riwayat th {
+  background: #2c3e50;
+  color: white;
+}
+

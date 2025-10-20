@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penyaluran - SIPANSOS</title>
+  <link rel="stylesheet" href="style.css"> <!-- css global -->
+  <link rel="stylesheet" href="penyaluran.css"> <!-- css khusus penyaluran -->
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>SIPANSOS</h2>
+    <a href="dasboard.html">🏠 Dashboard</a>
+  <a href="pengajuan.html">📄 Pengajuan</a>
+  <a href="verifikasi.html">✅ Verifikasi</a>
+  <a href="penyaluran.html">📦 Penyaluran</a>
+  <a href="laporan.html">📊 Laporan</a>
+  <a href="pengaturan.html">⚙️ Pengaturan</a>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h1>📦 Penyaluran Bantuan</h1>
+    <p>Daftar penerima bantuan yang sudah diverifikasi:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Penerima</th>
+          <th>Jenis Bantuan</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Siti Aminah</td>
+          <td>Sembako</td>
+          <td>Belum Disalurkan</td>
+          <td><button onclick="lihatDetail('Anita Rumbobiar', 'Sembako', 'Belum Disalurkan', '12 September 2025')">Lihat Detail</button></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Ahmad Fauzi</td>
+          <td>Bantuan Tunai</td>
+          <td>Sudah Disalurkan</td>
+          <td><button onclick="lihatDetail('Antoneta Bonggoibo', 'Bantuan Tunai', 'Sudah Disalurkan', '10 September 2025')">Lihat Detail</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Modal -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="tutupModal()">&times;</span>
+      <h2>Detail Penyaluran</h2>
+      <p><strong>Nama:</strong> <span id="detailNama"></span></p>
+      <p><strong>Jenis Bantuan:</strong> <span id="detailJenis"></span></p>
+      <p><strong>Status:</strong> <span id="detailStatus"></span></p>
+      <p><strong>Tanggal:</strong> <span id="detailTanggal"></span></p>
+    </div>
+  </div>
+
+  <script src="penyaluran.js"></script>
+</body>
+</html>

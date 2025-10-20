@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Pengajuan Bansos</title>
+  <link rel="stylesheet" href="pengajuan.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>SIPANSOS</h2>
+    <a href="dasboard.html">🏠 Dashboard</a>
+  <a href="pengajuan.html">📄 Pengajuan</a>
+  <a href="verifikasi.html">✅ Verifikasi</a>
+  <a href="penyaluran.html">📦 Penyaluran</a>
+  <a href="laporan.html">📊 Laporan</a>
+  <a href="pengaturan.html">⚙️ Pengaturan</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="header">
+      <h1>Form Pengajuan Bansos</h1>
+      <div>👤 Admin</div>
+    </div>
+
+    <!-- Form -->
+    <div class="form-container">
+      <form id="formPengajuan">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div class="form-group">
+          <label for="nik">NIK</label>
+          <input type="text" id="nik" name="nik" required>
+        </div>
+
+        <div class="form-group">
+          <label for="alamat">Alamat</label>
+          <textarea id="alamat" name="alamat" rows="3" required></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="jenis">Jenis Bansos</label>
+          <select id="jenis" name="jenis" required>
+            <option value="">-- Pilih Jenis Bansos --</option>
+            <option value="PKH">PKH</option>
+            <option value="BPNT">BPNT</option>
+            <option value="BLT">BLT</option>
+            <option value="Lainnya">Lainnya</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="penghasilan">Penghasilan Bulanan</label>
+          <input type="number" id="penghasilan" name="penghasilan" required>
+        </div>
+
+        <div class="form-group">
+          <label for="alasan">Alasan Pengajuan</label>
+          <textarea id="alasan" name="alasan" rows="3" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Ajukan</button>
+      </form>
+    </div>
+
+    <!-- Riwayat -->
+    <div class="riwayat">
+      <h2>Riwayat Pengajuan</h2>
+      <table id="riwayatTable">
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>NIK</th>
+            <th>Jenis</th>
+            <th>Tanggal</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Data riwayat akan ditambahkan di sini -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="pengajuan.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verifikasi Pengajuan - SIPANSOS</title>
+  <link rel="stylesheet" href="verifikasi.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>SIPANSOS</h2>
+    <a href="dasboard.html">🏠 Dashboard</a>
+  <a href="pengajuan.html">📄 Pengajuan</a>
+  <a href="verifikasi.html">✅ Verifikasi</a>
+  <a href="penyaluran.html">📦 Penyaluran</a>
+  <a href="laporan.html">📊 Laporan</a>
+  <a href="pengaturan.html">⚙️ Pengaturan</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="header">
+      <h1>Verifikasi Pengajuan Bansos</h1>
+      <div>👤 Admin</div>
+    </div>
+
+    <!-- Tabel Data -->
+    <div class="table-section">
+      <h2>Daftar Pengajuan</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>NIK</th>
+            <th>Jenis Bansos</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="data-verifikasi">
+          <!-- Data via JS -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Modal Detail -->
+  <div id="detailModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Detail Pengajuan</h2>
+      <p><strong>Nama:</strong> <span id="detail-nama"></span></p>
+      <p><strong>NIK:</strong> <span id="detail-nik"></span></p>
+      <p><strong>Alamat:</strong> <span id="detail-alamat"></span></p>
+      <p><strong>Jenis Bansos:</strong> <span id="detail-jenis"></span></p>
+      <p><strong>Status:</strong> <span id="detail-status"></span></p>
+      <p><strong>Tanggal Pengajuan:</strong> <span id="detail-tanggal"></span></p>
+    </div>
+  </div>
+
+  <script src="verifikasi.js"></script>
+</body>
+</html>
